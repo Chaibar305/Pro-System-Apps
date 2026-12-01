@@ -1,0 +1,221 @@
+{
+  "brand": {
+    "name": "Pro System Apps",
+    "shortName": "PSA",
+    "tagline": "Architects of Digital Systems & Enterprise AI Ecosystems"
+  },
+  "nav": {
+    "services": "Our Services",
+    "aiAutomation": "AI & Automation",
+    "software": "Software & ERP",
+    "webMobile": "Web & Mobile",
+    "cloudSecurity": "Cloud & Security",
+    "aiSimulator": "AI ROI Simulator",
+    "whyUs": "Why PSA",
+    "pricing": "Pricing & Packs",
+    "contact": "Contact",
+    "quoteCta": "Request a Quote",
+    "whatsappDirect": "WhatsApp Direct"
+  },
+  "megaMenu": {
+    "exploreTitle": "Enterprise Technology Solutions Catalog",
+    "exploreSubtitle": "High-precision software architectures engineered to scale your business.",
+    "viewAll": "Explore all 20+ solutions in the catalog",
+    "poles": {
+      "ai": "AI & Workflow Automation",
+      "aiSubtitle": "Autonomous WhatsApp conversational agents, n8n integrations, and enterprise RAG",
+      "software": "Custom Software & Business ERP",
+      "softwareSubtitle": "Bespoke management systems, POS, billing, inventory, and refactoring",
+      "webMobile": "Web & Mobile Engineering",
+      "webMobileSubtitle": "Next.js platforms, high-conversion e-commerce, and cross-platform apps",
+      "cloud": "Cloud, Hosting & Security",
+      "cloudSubtitle": "High-availability DevOps, sovereign cloud hosting, and continuous monitoring"
+    }
+  },
+  "modal": {
+    "title": "Regional Preferences",
+    "subtitle": "Customize your browsing language and currency display.",
+    "languageLabel": "Display Language",
+    "currencyLabel": "Billing & Estimation Currency",
+    "currencyHint": "All amounts will be dynamically converted using verified exchange rates.",
+    "applyBtn": "Apply Preferences",
+    "closeBtn": "Close"
+  },
+  "hero": {
+    "badge": "Elite Software Engineering & Enterprise AI Agency",
+    "titleLine1": "We Build Bespoke Software",
+    "titleHighlight": "& Autonomous AI Ecosystems",
+    "titleLine2": "for Ambitious Enterprises.",
+    "subtitle": "Pro System Apps architects robust software foundations, sovereign ERP systems, and automated n8n / WhatsApp AI agents that multiply your operational efficiency.",
+    "primaryCta": "Start Your Project",
+    "secondaryCta": "Simulate Your AI ROI",
+    "trustLabel": "Trusted by market leaders in Morocco, Europe, and the MENA region",
+    "stats": {
+      "projects": "+50",
+      "projectsLabel": "Successfully Delivered Systems",
+      "satisfaction": "99.8%",
+      "satisfactionLabel": "Client Satisfaction Rate",
+      "hoursSaved": "-65%",
+      "hoursSavedLabel": "Administrative Time Saved",
+      "support": "24/7",
+      "supportLabel": "Continuous Monitoring & AI"
+    },
+    "mockup": {
+      "erpTitle": "PSA Enterprise Core Engine v3.4",
+      "statusOnline": "SYSTEM ONLINE (99.98% UP)",
+      "agentStatus": "WhatsApp AI Agent Active",
+      "activeUsers": "1,420 Connected Users",
+      "revenueFlow": "Real-time Cash Flow Stream",
+      "aiWorkflows": "28 Active n8n Workflows",
+      "autoResolved": "89% Inquiries Auto-Resolved",
+      "recentLog": "Lead qualified & invoice generated autonomously"
+    }
+  },
+  "techStack": {
+    "title": "Modern Tech Stack & High-Performance Ecosystem",
+    "subtitle": "Zero compromise on data security, system speed, and cloud scalability."
+  },
+  "services": {
+    "sectionBadge": "Core Technical Capabilities",
+    "title": "Software Solutions & Operational Intelligence",
+    "subtitle": "4 dedicated divisions to build, modernize, and automate your entire business operations.",
+    "tabs": {
+      "all": "All Solutions",
+      "ai": "AI & Automation",
+      "software": "Software & ERP",
+      "webMobile": "Web & Mobile",
+      "cloud": "Cloud & Hosting"
+    },
+    "featuresLabel": "Included in this solution:",
+    "startingAt": "Starting from",
+    "perMonth": "/month",
+    "customEstimate": "Custom Quote Upon Review",
+    "quoteBtn": "Request Quote",
+    "consultBtn": "Speak with an Architect"
+  },
+  "aiSimulator": {
+    "sectionBadge": "Operational ROI Simulator",
+    "title": "How Many Hours & Budget Can AI Save Your Business?",
+    "subtitle": "Use our dynamic simulator based on your current customer requests, manual order entry, and daily bottlenecks.",
+    "sectorLabel": "Your Business Industry",
+    "sectors": {
+      "ecommerce": "E-Commerce & Retail",
+      "services": "Professional Services & Consulting",
+      "realestate": "Real Estate & Development",
+      "tourism": "Travel, Tourism & Hospitality",
+      "industry": "Manufacturing & Logistics",
+      "clinic": "Medical Clinics & Healthcare"
+    },
+    "teamSizeLabel": "Operational team members performing manual/support tasks:",
+    "employees": "team members",
+    "hoursSpentLabel": "Hours lost per week on manual typing / support per person:",
+    "hoursPerWeek": "hrs/week",
+    "hourlyCostLabel": "Estimated average hourly cost per employee:",
+    "resultsTitle": "Projected Impact of PSA AI Agents & n8n Workflows:",
+    "hoursSavedWeekly": "Hours Saved Per Week",
+    "hoursSavedYearly": "Hours Freed Up Annually for Growth",
+    "moneySavedYearly": "Estimated Annual Gross Savings",
+    "roiEstimate": "Estimated Operational ROI",
+    "recommendationTitle": "Recommended Architecture for Your Business:",
+    "recommendationText": "Deployment of an autonomous WhatsApp AI agent integrated into your CRM/ERP through n8n for real-time lead qualification, automated PDF quotes, and live inventory sync without human bottlenecks.",
+    "ctaSimulate": "Deploy This System"
+  },
+  "whyUs": {
+    "sectionBadge": "The Pro System Apps Commitment",
+    "title": "Why Leading Enterprises Choose Our Architecture",
+    "subtitle": "We don't sell disposable templates. We forge robust, scalable, and sovereign digital assets.",
+    "pillars": {
+      "custom": {
+        "title": "100% Bespoke & Proprietary Code",
+        "desc": "No boilerplate cookie-cutter templates. Your software is tailored to your exact operational workflows with 100% IP ownership.",
+        "metric": "100% Dedicated Code"
+      },
+      "support": {
+        "title": "Local Senior Support & Rapid Response",
+        "desc": "A seasoned engineering team in Morocco available via WhatsApp, phone, and swift on-site intervention when needed.",
+        "metric": "< 15 min Response SLA"
+      },
+      "security": {
+        "title": "Strict Data Sovereignty & Security",
+        "desc": "Full CNDP & GDPR compliance, end-to-end database encryption, geo-redundant backups, and systematic vulnerability audits.",
+        "metric": "Zero Leak Guarantee"
+      },
+      "modern": {
+        "title": "Next-Gen High Performance Tech",
+        "desc": "Next.js 14+, TypeScript, Supabase, Docker, and n8n. Sub-second load times and effortless scalability to millions of events.",
+        "metric": "99.9% Uptime SLA"
+      }
+    }
+  },
+  "pricing": {
+    "sectionBadge": "Transparent Pricing Plans",
+    "title": "Clear Investments with Zero Hidden Fees",
+    "subtitle": "Select the plan suited to your current growth stage or request a tailored enterprise proposal.",
+    "mostPopular": "Most Popular Choice",
+    "choosePlan": "Select This Plan",
+    "included": "Everything included:",
+    "plans": {
+      "starterWeb": {
+        "name": "High-End Web & Conversion Pack",
+        "tagline": "Establish undeniable tech authority and maximize visitor-to-client conversion."
+      },
+      "aiAutomation": {
+        "name": "AI & Automation Pro Pack",
+        "tagline": "Automate WhatsApp customer interactions, lead scoring, and n8n pipelines effortlessly."
+      },
+      "businessErp": {
+        "name": "Custom ERP / Business Software",
+        "tagline": "End-to-end proprietary management system: sales, inventory, invoicing, and HR."
+      },
+      "cloudSupport": {
+        "name": "Cloud DevOps & Support Pack",
+        "tagline": "24/7 server monitoring, proactive updates, continuous backups, and dedicated priority hotline."
+      }
+    }
+  },
+  "contact": {
+    "sectionBadge": "Let's Discuss Your Project",
+    "title": "Turn Your Ambitions Into High-Yield Systems",
+    "subtitle": "Complete this technical evaluation form. A PSA senior software architect will reach out within 2 hours with an initial assessment.",
+    "form": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "e.g. David Vance",
+      "company": "Company Name",
+      "companyPlaceholder": "e.g. Apex Global Solutions",
+      "email": "Business Email Address",
+      "emailPlaceholder": "david@company.com",
+      "phone": "Phone / WhatsApp",
+      "phonePlaceholder": "+212 6 XX XX XX XX",
+      "serviceLabel": "Target Core Solution",
+      "servicePlaceholder": "Select your priority need...",
+      "budgetLabel": "Estimated Project Budget",
+      "budgetPlaceholder": "Select your budget range...",
+      "message": "Project Details & Current Bottlenecks",
+      "messagePlaceholder": "Briefly describe your objectives, timeline, and current system pain points...",
+      "submitBtn": "Submit Quote Request",
+      "submitting": "Submitting...",
+      "successTitle": "Request Received Successfully!",
+      "successText": "Thank you for reaching out. Our engineering team is reviewing your project details and will contact you shortly.",
+      "securityNote": "Your data is strictly confidential and protected in accordance with international security standards."
+    },
+    "directContacts": {
+      "title": "Direct PSA Channels",
+      "phoneLabel": "Engineering & Business Hotline",
+      "emailLabel": "General Inquiries Email",
+      "locationLabel": "Headquarters & Tech Labs",
+      "locationValue": "Casablanca, Morocco - Serving National & Global Clients",
+      "hoursLabel": "Support Availability",
+      "hoursValue": "Monday - Saturday: 08:30 - 19:00 | 24/7 on-call for Managed Cloud SLA contracts"
+    }
+  },
+  "footer": {
+    "description": "Pro System Apps (PSA) is a premier software engineering firm specialized in bespoke ERPs, business operating systems, and autonomous AI agents designed to accelerate enterprise productivity.",
+    "quickLinks": "Quick Links",
+    "legalLinks": "Legal & Compliance",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "security": "Data Security Charter",
+    "rights": "All rights reserved. Engineered with excellence by Pro System Apps.",
+    "systemStatus": "All Systems Fully Operational (99.98% SLA)"
+  }
+}

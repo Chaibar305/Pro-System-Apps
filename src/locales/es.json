@@ -1,0 +1,221 @@
+{
+  "brand": {
+    "name": "Pro System Apps",
+    "shortName": "PSA",
+    "tagline": "Arquitectos de Sistemas Digitales e IA para Empresas"
+  },
+  "nav": {
+    "services": "Nuestros Servicios",
+    "aiAutomation": "IA y Automatización",
+    "software": "Software y ERP",
+    "webMobile": "Web y Móvil",
+    "cloudSecurity": "Cloud y Seguridad",
+    "aiSimulator": "Simulador ROI de IA",
+    "whyUs": "Por Qué PSA",
+    "pricing": "Planes y Precios",
+    "contact": "Contacto",
+    "quoteCta": "Solicitar Presupuesto",
+    "whatsappDirect": "WhatsApp Directo"
+  },
+  "megaMenu": {
+    "exploreTitle": "Catálogo de Soluciones Tecnológicas Empresariales",
+    "exploreSubtitle": "Arquitecturas de software de alta precisión diseñadas para acelerar el crecimiento.",
+    "viewAll": "Ver las más de 20 soluciones en el catálogo",
+    "poles": {
+      "ai": "División IA y Automatización",
+      "aiSubtitle": "Agentes autónomos de WhatsApp, integraciones n8n y flujos inteligentes 24/7",
+      "software": "División Software y ERP a Medida",
+      "softwareSubtitle": "Sistemas de gestión empresarial 100% personalizados, POS y refactorización",
+      "webMobile": "División Desarrollo Web y Móvil",
+      "webMobileSubtitle": "Plataformas modernas Next.js, comercio electrónico y apps multiplataforma",
+      "cloud": "División Cloud y Hospedaje",
+      "cloudSubtitle": "Infraestructura de alta disponibilidad, seguridad avanzada y monitorización"
+    }
+  },
+  "modal": {
+    "title": "Preferencias Regionales",
+    "subtitle": "Personaliza tu idioma de navegación y la moneda para presupuestos y tarifas.",
+    "languageLabel": "Idioma de visualización",
+    "currencyLabel": "Moneda de facturación y estimación",
+    "currencyHint": "Todos los importes se convierten en tiempo real según los tipos de cambio actuales.",
+    "applyBtn": "Aplicar preferencias",
+    "closeBtn": "Cerrar"
+  },
+  "hero": {
+    "badge": "Agencia de Ingeniería de Software e IA Empresarial",
+    "titleLine1": "Construimos Software a Medida",
+    "titleHighlight": "y Ecosistemas de IA Autónomos",
+    "titleLine2": "para Empresas Ambiciosas.",
+    "subtitle": "Pro System Apps diseña arquitecturas de software robustas, ERPs corporativos propios y automatizaciones n8n con agentes de IA en WhatsApp para multiplicar tu rentabilidad.",
+    "primaryCta": "Comenzar Proyecto",
+    "secondaryCta": "Simular Rentabilidad IA",
+    "trustLabel": "Elegido por empresas líderes en Marruecos, Europa y Latinoamérica",
+    "stats": {
+      "projects": "+50",
+      "projectsLabel": "Sistemas implementados con éxito",
+      "satisfaction": "99.8%",
+      "satisfactionLabel": "Tasa de satisfacción del cliente",
+      "hoursSaved": "-65%",
+      "hoursSavedLabel": "Tiempo administrativo reducido",
+      "support": "24/7",
+      "supportLabel": "Monitorización y agentes activos"
+    },
+    "mockup": {
+      "erpTitle": "PSA Enterprise Core Engine v3.4",
+      "statusOnline": "SISTEMA ONLINE (99.98% UP)",
+      "agentStatus": "Agente IA WhatsApp Conectado",
+      "activeUsers": "1,420 usuarios conectados",
+      "revenueFlow": "Flujo de ingresos en tiempo real",
+      "aiWorkflows": "28 flujos n8n activos",
+      "autoResolved": "89% de consultas resueltas automáticamente",
+      "recentLog": "Lead calificado y factura generada con éxito"
+    }
+  },
+  "techStack": {
+    "title": "Tecnologías Modernas y Ecosistema de Alto Rendimiento",
+    "subtitle": "Cero compromisos en seguridad de datos, velocidad y escalabilidad en la nube."
+  },
+  "services": {
+    "sectionBadge": "Nuestra Experiencia Técnica",
+    "title": "Soluciones de Software e Inteligencia Operacional",
+    "subtitle": "4 divisiones clave para diseñar, modernizar y automatizar la totalidad de tus procesos de negocio.",
+    "tabs": {
+      "all": "Todos los servicios",
+      "ai": "IA y Automatización",
+      "software": "Software y ERP",
+      "webMobile": "Web y Móvil",
+      "cloud": "Cloud y Hospedaje"
+    },
+    "featuresLabel": "Incluido en la solución:",
+    "startingAt": "A partir de",
+    "perMonth": "/mes",
+    "customEstimate": "Bajo presupuesto personalizado",
+    "quoteBtn": "Solicitar presupuesto",
+    "consultBtn": "Hablar con un arquitecto"
+  },
+  "aiSimulator": {
+    "sectionBadge": "Simulador de Rentabilidad Operativa",
+    "title": "¿Cuántas Horas y Dinero Puede Ahorrarle la IA a su Empresa?",
+    "subtitle": "Pruebe nuestra calculadora interactiva basada en sus flujos diarios de consultas, pedidos y gestiones repetitivas.",
+    "sectorLabel": "Sector de actividad",
+    "sectors": {
+      "ecommerce": "Comercio Electrónico y Distribución",
+      "services": "Servicios Profesionales y Consultoría",
+      "realestate": "Inmobiliaria y Construcción",
+      "tourism": "Turismo, Hoteles y Viajes",
+      "industry": "Industria, Logística y Suministro",
+      "clinic": "Clínicas Médicas y Salud"
+    },
+    "teamSizeLabel": "Personas del equipo dedicadas a tareas manuales o soporte:",
+    "employees": "colaboradores",
+    "hoursSpentLabel": "Horas semanales dedicadas a entradas manuales o soporte por persona:",
+    "hoursPerWeek": "horas/semana",
+    "hourlyCostLabel": "Coste por hora promedio estimado por colaborador:",
+    "resultsTitle": "Impacto Proyectado con Sistemas PSA (Agentes IA + n8n):",
+    "hoursSavedWeekly": "Horas ahorradas por semana",
+    "hoursSavedYearly": "Horas liberadas al año para ventas y crecimiento",
+    "moneySavedYearly": "Ahorro financiero bruto anual estimado",
+    "roiEstimate": "Retorno de inversión estimado",
+    "recommendationTitle": "Arquitectura recomendada para su empresa:",
+    "recommendationText": "Despliegue de un agente de IA en WhatsApp conectado a su ERP/CRM mediante n8n para calificación instantánea de leads, cotizaciones en PDF y sincronización de stock en tiempo real.",
+    "ctaSimulate": "Implementar esta automatización"
+  },
+  "whyUs": {
+    "sectionBadge": "El Compromiso Pro System Apps",
+    "title": "¿Por Qué las Empresas Exigentes Confían en PSA?",
+    "subtitle": "No vendemos plantillas desechables: forjamos sistemas de información robustos y seguros.",
+    "pillars": {
+      "custom": {
+        "title": "100% a Medida y Código Propietario",
+        "desc": "Sin plantillas genéricas. Tu software se desarrolla exactamente para tus procesos comerciales con propiedad intelectual total.",
+        "metric": "100% Código Dedicado"
+      },
+      "support": {
+        "title": "Soporte Local y Respuesta Rápida",
+        "desc": "Un equipo técnico senior disponible vía WhatsApp, teléfono y soporte directo para garantizar la continuidad de tu operativa.",
+        "metric": "< 15 min Tiempo de Respuesta"
+      },
+      "security": {
+        "title": "Seguridad Rigurosa y Datos Protegidos",
+        "desc": "Cumplimiento normativo, cifrado de datos de extremo a extremo, copias de seguridad continuas y auditorías de vulnerabilidad.",
+        "metric": "Garantía Cero Fugas"
+      },
+      "modern": {
+        "title": "Arquitectura Moderna de Alta Velocidad",
+        "desc": "Next.js 14+, TypeScript, Supabase, Docker y n8n. Cargas ultrarrápidas y capacidad para escalar a millones de operaciones.",
+        "metric": "99.9% Disponibilidad"
+      }
+    }
+  },
+  "pricing": {
+    "sectionBadge": "Planes y Precios Claros",
+    "title": "Inversiones Transparentes Sin Costes Ocultos",
+    "subtitle": "Elige la fórmula ideal para tu escala actual o solicita una cotización personalizada a medida.",
+    "mostPopular": "La opción más solicitada",
+    "choosePlan": "Elegir este plan",
+    "included": "Todo lo que incluye:",
+    "plans": {
+      "starterWeb": {
+        "name": "Pack Web Corporativa y CRO",
+        "tagline": "Para consolidar una presencia de alta gama y maximizar la conversión de clientes."
+      },
+      "aiAutomation": {
+        "name": "Pack IA y Automatización Pro",
+        "tagline": "Automatiza la atención en WhatsApp, calificación de leads y flujos n8n sin esfuerzo."
+      },
+      "businessErp": {
+        "name": "Pack ERP / Software a Medida",
+        "tagline": "Sistema de gestión integral personalizado: ventas, inventario, facturas y personal."
+      },
+      "cloudSupport": {
+        "name": "Pack Cloud y Mantenimiento Continuo",
+        "tagline": "Monitorización 24/7, actualizaciones seguras, copias de seguridad y soporte prioritario."
+      }
+    }
+  },
+  "contact": {
+    "sectionBadge": "Hablemos de tu Proyecto",
+    "title": "Transformemos tus Ambiciones en Sistemas de Alto Rendimiento",
+    "subtitle": "Completa este formulario de evaluación técnica. Un arquitecto de PSA te contactará en menos de 2 horas.",
+    "form": {
+      "fullName": "Nombre completo",
+      "fullNamePlaceholder": "ej: Carlos Mendoza",
+      "company": "Nombre de la empresa",
+      "companyPlaceholder": "ej: Innova Logística SL",
+      "email": "Correo electrónico corporativo",
+      "emailPlaceholder": "carlos@empresa.com",
+      "phone": "Teléfono / WhatsApp",
+      "phonePlaceholder": "+212 6 XX XX XX XX",
+      "serviceLabel": "Área o solución deseada",
+      "servicePlaceholder": "Selecciona tu necesidad prioritaria...",
+      "budgetLabel": "Presupuesto aproximado",
+      "budgetPlaceholder": "Selecciona tu rango de inversión...",
+      "message": "Detalles del proyecto o retos actuales",
+      "messagePlaceholder": "Describe brevemente tus objetivos, plazos y los retos que afronta tu operativa actualmente...",
+      "submitBtn": "Enviar solicitud de presupuesto",
+      "submitting": "Enviando...",
+      "successTitle": "¡Solicitud enviada con éxito!",
+      "successText": "Gracias por contactar con PSA. Nuestro equipo técnico está revisando tus datos y te responderá en breve.",
+      "securityNote": "Tus datos son estrictamente confidenciales y están protegidos según los estándares internacionales de seguridad."
+    },
+    "directContacts": {
+      "title": "Canales Directos PSA",
+      "phoneLabel": "Línea Directa de Consultoría",
+      "emailLabel": "Email Corporativo",
+      "locationLabel": "Sede y Laboratorios Técnicos",
+      "locationValue": "Casablanca, Marruecos - Cobertura Nacional e Internacional",
+      "hoursLabel": "Disponibilidad de Soporte",
+      "hoursValue": "Lunes - Sábado: 08:30 - 19:00 | Soporte 24/7 para contratos de administración Cloud"
+    }
+  },
+  "footer": {
+    "description": "Pro System Apps (PSA) es una firma de ingeniería de software especializada en ERP a medida, sistemas operativos de gestión y agentes de IA autónomos para acelerar la productividad empresarial.",
+    "quickLinks": "Enlaces Rápidos",
+    "legalLinks": "Legal y Cumplimiento",
+    "privacy": "Política de Privacidad",
+    "terms": "Condiciones del Servicio",
+    "security": "Seguridad de Datos",
+    "rights": "Todos los derechos reservados. Diseñado y programado por Pro System Apps.",
+    "systemStatus": "Todos los sistemas operativos al 100% (99.98% SLA)"
+  }
+}
